@@ -1,6 +1,6 @@
-# Cloud, AWS & Linux Roadmap
+# Embedded Linux / IoT + AWS IoT Roadmap
 
-My 5-month placement roadmap to become ready for cloud support, Linux admin trainee, NOC and junior cloud roles.
+My 5-month placement roadmap to become ready for Embedded Software, Firmware, IoT, Embedded Linux and Edge/IoT Platform roles.
 
 ## Progress
 
@@ -10,8 +10,14 @@ My 5-month placement roadmap to become ready for cloud support, Linux admin trai
 - Logged into Ubuntu Server
 - Practised basic Linux commands: whoami, pwd, ls, ls -l, mkdir, cd, touch, echo, cat
 - Created cloud-roadmap folder and day1.txt file
+- Created this GitHub repository
+
+### Day 2 - 29 Dec 2026
+- Fixed route: Embedded Linux / IoT-Edge Firmware + AWS IoT
+- Day 1 Linux/GitHub work counts as foundation for this route
+- Practising Linux file commands: cp, mv, rm, grep, find
 
 ## Goal
-Build strong Linux, networking and AWS skills with two polished projects:
-1. Resume website on AWS
-2. ESP32 motor monitoring data to AWS IoT Core
+Build strong Embedded C, Linux, ESP32/STM32, FreeRTOS, MQTT and AWS IoT skills with two polished projects:
+1. ESP32-S3 motor condition-monitoring system sending vibration, temperature, current and RPM data to AWS IoT Core with dashboard and alerts
+2. OTA update / data-logger project with cloud sync
