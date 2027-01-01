@@ -17,6 +17,11 @@ My 5-month placement roadmap to become ready for Embedded Software, Firmware, Io
 - Day 1 Linux/GitHub work counts as foundation for this route
 - Practising Linux file commands: cp, mv, rm, grep, find
 
+### Day 3 - 1 Jan 2027
+- Learned Linux file permissions: r = read, w = write, x = execute
+- Practised ls -l, chmod 600, chmod 644
+- Made hello.sh executable with chmod +x and ran it
+
 ## Goal
 Build strong Embedded C, Linux, ESP32/STM32, FreeRTOS, MQTT and AWS IoT skills with two polished projects:
 1. ESP32-S3 motor condition-monitoring system sending vibration, temperature, current and RPM data to AWS IoT Core with dashboard and alerts
