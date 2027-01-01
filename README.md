@@ -17,7 +17,7 @@ My 5-month placement roadmap to become ready for Embedded Software, Firmware, Io
 - Day 1 Linux/GitHub work counts as foundation for this route
 - Practising Linux file commands: cp, mv, rm, grep, find
 
-### Day 3 - 1 Jan 2027
+### Day 3 - 30 Dec 2026
 - Learned Linux file permissions: r = read, w = write, x = execute
 - Practised ls -l, chmod 600, chmod 644
 - Made hello.sh executable with chmod +x and ran it
@@ -26,6 +26,11 @@ My 5-month placement roadmap to become ready for Embedded Software, Firmware, Io
 - Learned log files, grep search, and pipe |
 - Practised cat, grep WARNING, wc -l on temp.log
 - Made first C program sensor.c, compiled with gcc, warned when motor temperature crossed 35 C
+
+### Day 5 - 1 Jan 2027
+- Learned Linux processes, PID, background jobs
+- Practised ps aux, grep, sleep &, jobs, kill
+- Made motor.c using int and float variables for RPM and current
 
 ## Goal
 Build strong Embedded C, Linux, ESP32/STM32, FreeRTOS, MQTT and AWS IoT skills with two polished projects:
