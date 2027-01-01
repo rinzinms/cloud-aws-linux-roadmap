@@ -22,6 +22,11 @@ My 5-month placement roadmap to become ready for Embedded Software, Firmware, Io
 - Practised ls -l, chmod 600, chmod 644
 - Made hello.sh executable with chmod +x and ran it
 
+### Day 4 - 1 Jan 2027
+- Learned log files, grep search, and pipe |
+- Practised cat, grep WARNING, wc -l on temp.log
+- Made first C program sensor.c, compiled with gcc, warned when motor temperature crossed 35 C
+
 ## Goal
 Build strong Embedded C, Linux, ESP32/STM32, FreeRTOS, MQTT and AWS IoT skills with two polished projects:
 1. ESP32-S3 motor condition-monitoring system sending vibration, temperature, current and RPM data to AWS IoT Core with dashboard and alerts
